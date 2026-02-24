@@ -12,6 +12,8 @@ Vous trouverez ci-dessous les différents volets de notre architecture :
 
 [Spécification API (openapi.yaml)](https://github.com/axel-heureux/tcg-arena/blob/main/docs/openapi.yaml) : La définition standardisée de nos points d'entrée (endpoints), consultable via Swagger ou Redoc.
 
+[User Stories (user_stories.md)](https://github.com/axel-heureux/tcg-arena/blob/main/docs/user_stories.md) : Le backlog détaillé présentant les fonctionnalités, leur priorité MoSCoW et leur complexité selon la suite de Fibonacci.
+
 <hr>
 
 _Note aux contributeurs : Toute modification de la conception doit faire l'objet d'une Pull Request sur la branche principale afin d'être validée par l'équipe._
